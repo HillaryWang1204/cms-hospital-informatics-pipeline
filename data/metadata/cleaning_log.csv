@@ -1,0 +1,32 @@
+step,rows_before,rows_after,rows_removed,affected_count,note
+raw_load,5435,5435,0,0,Read every column as text; preserve IDs and ZIP codes
+trim_spaces,5435,5435,0,0,Count is the number of cells trimmed
+normalize_missing,5435,5435,0,28167,Count is the number of cells set to missing
+birthing_designation,5435,5435,0,3193,Blank cells mapped to N in a new column; N means no designation recorded
+check_ids,5435,5435,0,0,Rows with missing or duplicate IDs; stop if found
+check_format: Facility ID,5435,5435,0,0,Rows not matching the expected format (ID: 5 digits + digit or F; ZIP: 5 digits)
+check_format: ZIP Code,5435,5435,0,0,Rows not matching the expected format (ID: 5 digits + digit or F; ZIP: 5 digits)
+convert: Hospital overall rating,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: MORT Group Measure Count,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Facility MORT Measures,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of MORT Measures Better,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of MORT Measures No Different,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of MORT Measures Worse,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Safety Group Measure Count,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Facility Safety Measures,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Safety Measures Better,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Safety Measures No Different,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Safety Measures Worse,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: READM Group Measure Count,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Facility READM Measures,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of READM Measures Better,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of READM Measures No Different,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of READM Measures Worse,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Pt Exp Group Measure Count,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Facility Pt Exp Measures,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: TE Group Measure Count,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+convert: Count of Facility TE Measures,5435,5435,0,0,Count is nonmissing values that failed numeric conversion
+check_rating,5435,5435,0,0,Invalid ratings are flagged and set to missing
+check_counts,5435,5435,0,0,Negative or noninteger count cells; stop if found
+add_analysis_columns,5435,5435,0,5435,"Added availability, ownership, region and study-sample flags; kept source categories"
+save_parquet,5435,5435,0,0,Saved cleaned data; no rows removed

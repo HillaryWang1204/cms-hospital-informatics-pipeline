@@ -1,0 +1,242 @@
+{
+  "schema_version": "2.0",
+  "analysis": "rating_coverage",
+  "group_by": "ownership",
+  "cohort": "main",
+  "min_group_n": 30,
+  "input_n": 5435,
+  "cohort_n": 4480,
+  "outside_cohort_n": 955,
+  "small_group_excluded_n": 17,
+  "tested_n": 4463,
+  "coverage": [
+    {
+      "group": "Federal",
+      "unrated_n": 22,
+      "rated_n": 12,
+      "total_n": 34,
+      "rated_percent": 35.294117647058826
+    },
+    {
+      "group": "For-profit",
+      "unrated_n": 269,
+      "rated_n": 516,
+      "total_n": 785,
+      "rated_percent": 65.73248407643312
+    },
+    {
+      "group": "Government",
+      "unrated_n": 475,
+      "rated_n": 444,
+      "total_n": 919,
+      "rated_percent": 48.313384113166485
+    },
+    {
+      "group": "Non-profit",
+      "unrated_n": 646,
+      "rated_n": 2079,
+      "total_n": 2725,
+      "rated_percent": 76.29357798165138
+    },
+    {
+      "group": "Tribal",
+      "unrated_n": 14,
+      "rated_n": 3,
+      "total_n": 17,
+      "rated_percent": 17.647058823529413
+    }
+  ],
+  "excluded_groups": [
+    {
+      "group": "Tribal",
+      "unrated_n": 14,
+      "rated_n": 3,
+      "total_n": 17,
+      "rated_percent": 17.647058823529413
+    }
+  ],
+  "tested_groups": [
+    "Federal",
+    "For-profit",
+    "Government",
+    "Non-profit"
+  ],
+  "statistics": {
+    "chi2": 269.75032713141104,
+    "p_value": 3.4952874499713876e-58,
+    "p_value_display": "< 0.001",
+    "p_value_note": "Numerical chi-square upper-tail probability.",
+    "log10_p_value": -57.4565171023781,
+    "log10_p_value_note": "From scipy.stats.chi2.logsf; null if the log-tail calculation is not finite.",
+    "dof": 3,
+    "cramers_v": 0.24584849079015744,
+    "effect_size_note": "Uncorrected Cramer's V.",
+    "min_expected": 10.756889984315483,
+    "n_expected_lt_5": 0,
+    "n_observed_lt_5": 0,
+    "expected_columns": [
+      "unrated_n",
+      "rated_n"
+    ],
+    "expected": [
+      [
+        10.756889984315483,
+        23.24311001568452
+      ],
+      [
+        248.35760699081337,
+        536.6423930091867
+      ],
+      [
+        290.7524086937038,
+        628.2475913062962
+      ],
+      [
+        862.1330943311674,
+        1862.8669056688327
+      ]
+    ],
+    "yates_correction": false
+  },
+  "external_reference": {
+    "source_url": "https://data.cms.gov/provider-data/topics/hospitals/overall-hospital-quality-star-rating",
+    "source_checked_on": "2026-12-11",
+    "reference_period": "April 2026",
+    "snapshot_release": "2026-11-12",
+    "scope": "All rated hospitals in the full input snapshot",
+    "comparison": [
+      {
+        "stars": 1,
+        "snapshot_n": 198,
+        "reference_n": 204,
+        "difference_n": -6
+      },
+      {
+        "stars": 2,
+        "snapshot_n": 659,
+        "reference_n": 670,
+        "difference_n": -11
+      },
+      {
+        "stars": 3,
+        "snapshot_n": 981,
+        "reference_n": 991,
+        "difference_n": -10
+      },
+      {
+        "stars": 4,
+        "snapshot_n": 944,
+        "reference_n": 953,
+        "difference_n": -9
+      },
+      {
+        "stars": 5,
+        "snapshot_n": 384,
+        "reference_n": 385,
+        "difference_n": -1
+      }
+    ],
+    "snapshot_rated_total": 3166,
+    "reference_rated_total": 3203,
+    "note": "A contextual check across different releases, not an equality test. Release and population differences may explain discrepancies; aggregate counts alone cannot establish why hospitals differ. The reference rated total is the sum of five star categories, not the page's N=4609."
+  },
+  "unrated_footnotes_by_type": [
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "11",
+      "hospital_n": 1
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "16",
+      "hospital_n": 381
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "16, 23",
+      "hospital_n": 3
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "19",
+      "hospital_n": 17
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "5",
+      "hospital_n": 38
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "16",
+      "hospital_n": 926
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "19",
+      "hospital_n": 12
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "5",
+      "hospital_n": 48
+    }
+  ],
+  "group_type_composition": [
+    {
+      "analysis_group": "Federal",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 25
+    },
+    {
+      "analysis_group": "Federal",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 9
+    },
+    {
+      "analysis_group": "For-profit",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 716
+    },
+    {
+      "analysis_group": "For-profit",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 69
+    },
+    {
+      "analysis_group": "Government",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 409
+    },
+    {
+      "analysis_group": "Government",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 510
+    },
+    {
+      "analysis_group": "Non-profit",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 1935
+    },
+    {
+      "analysis_group": "Non-profit",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 790
+    },
+    {
+      "analysis_group": "Tribal",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 9
+    },
+    {
+      "analysis_group": "Tribal",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 8
+    }
+  ],
+  "warnings": [
+    "Unadjusted exploratory associations may reflect reporting rules and hospital mix. They are not causal and do not identify MAR versus MNAR. Secondary comparisons have no multiple-testing adjustment.",
+    "Federal membership changes when VA is added. Similar overall V values do not establish stability of this ownership group's coverage."
+  ],
+  "generated_at_utc": "2026-12-11T22:48:02.001844+00:00"
+}

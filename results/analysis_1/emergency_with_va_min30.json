@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.0",
+  "analysis": "rating_coverage",
+  "group_by": "emergency",
+  "cohort": "with_va",
+  "min_group_n": 30,
+  "input_n": 5435,
+  "cohort_n": 4612,
+  "outside_cohort_n": 823,
+  "small_group_excluded_n": 0,
+  "tested_n": 4612,
+  "coverage": [
+    {
+      "group": "No",
+      "unrated_n": 187,
+      "rated_n": 149,
+      "total_n": 336,
+      "rated_percent": 44.345238095238095
+    },
+    {
+      "group": "Yes",
+      "unrated_n": 1259,
+      "rated_n": 3017,
+      "total_n": 4276,
+      "rated_percent": 70.55659494855004
+    }
+  ],
+  "excluded_groups": [],
+  "tested_groups": [
+    "No",
+    "Yes"
+  ],
+  "statistics": {
+    "chi2": 99.44113563318702,
+    "p_value": 2.0208130649870314e-23,
+    "p_value_display": "< 0.001",
+    "p_value_note": "Numerical chi-square upper-tail probability.",
+    "log10_p_value": -22.694473858973307,
+    "log10_p_value_note": "From scipy.stats.chi2.logsf; null if the log-tail calculation is not finite.",
+    "dof": 1,
+    "cramers_v": 0.14683797558526235,
+    "effect_size_note": "For a 2 by 2 table, Cramer's V equals the absolute value of phi.",
+    "min_expected": 105.3460537727667,
+    "n_expected_lt_5": 0,
+    "n_observed_lt_5": 0,
+    "expected_columns": [
+      "unrated_n",
+      "rated_n"
+    ],
+    "expected": [
+      [
+        105.3460537727667,
+        230.6539462272333
+      ],
+      [
+        1340.6539462272333,
+        2935.3460537727665
+      ]
+    ],
+    "yates_correction": false
+  },
+  "external_reference": {
+    "source_url": "https://data.cms.gov/provider-data/topics/hospitals/overall-hospital-quality-star-rating",
+    "source_checked_on": "2026-12-11",
+    "reference_period": "April 2026",
+    "snapshot_release": "2026-11-12",
+    "scope": "All rated hospitals in the full input snapshot",
+    "comparison": [
+      {
+        "stars": 1,
+        "snapshot_n": 198,
+        "reference_n": 204,
+        "difference_n": -6
+      },
+      {
+        "stars": 2,
+        "snapshot_n": 659,
+        "reference_n": 670,
+        "difference_n": -11
+      },
+      {
+        "stars": 3,
+        "snapshot_n": 981,
+        "reference_n": 991,
+        "difference_n": -10
+      },
+      {
+        "stars": 4,
+        "snapshot_n": 944,
+        "reference_n": 953,
+        "difference_n": -9
+      },
+      {
+        "stars": 5,
+        "snapshot_n": 384,
+        "reference_n": 385,
+        "difference_n": -1
+      }
+    ],
+    "snapshot_rated_total": 3166,
+    "reference_rated_total": 3203,
+    "note": "A contextual check across different releases, not an equality test. Release and population differences may explain discrepancies; aggregate counts alone cannot establish why hospitals differ. The reference rated total is the sum of five star categories, not the page's N=4609."
+  },
+  "unrated_footnotes_by_type": [
+    {
+      "Hospital Type": "Acute Care - Veterans Administration",
+      "Hospital overall rating footnote": "16",
+      "hospital_n": 20
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "11",
+      "hospital_n": 1
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "16",
+      "hospital_n": 381
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "16, 23",
+      "hospital_n": 3
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "19",
+      "hospital_n": 17
+    },
+    {
+      "Hospital Type": "Acute Care Hospitals",
+      "Hospital overall rating footnote": "5",
+      "hospital_n": 38
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "16",
+      "hospital_n": 926
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "19",
+      "hospital_n": 12
+    },
+    {
+      "Hospital Type": "Critical Access Hospitals",
+      "Hospital overall rating footnote": "5",
+      "hospital_n": 48
+    }
+  ],
+  "group_type_composition": [
+    {
+      "analysis_group": "No",
+      "Hospital Type": "Acute Care - Veterans Administration",
+      "hospital_n": 20
+    },
+    {
+      "analysis_group": "No",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 276
+    },
+    {
+      "analysis_group": "No",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 40
+    },
+    {
+      "analysis_group": "Yes",
+      "Hospital Type": "Acute Care - Veterans Administration",
+      "hospital_n": 112
+    },
+    {
+      "analysis_group": "Yes",
+      "Hospital Type": "Acute Care Hospitals",
+      "hospital_n": 2818
+    },
+    {
+      "analysis_group": "Yes",
+      "Hospital Type": "Critical Access Hospitals",
+      "hospital_n": 1346
+    }
+  ],
+  "warnings": [
+    "Unadjusted exploratory associations may reflect reporting rules and hospital mix. They are not causal and do not identify MAR versus MNAR. Secondary comparisons have no multiple-testing adjustment."
+  ],
+  "generated_at_utc": "2026-12-11T22:48:02.976602+00:00"
+}

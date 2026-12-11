@@ -1,0 +1,42 @@
+{
+  "source_url": "https://data.cms.gov/provider-data/topics/hospitals/overall-hospital-quality-star-rating",
+  "source_checked_on": "2026-12-11",
+  "reference_period": "April 2026",
+  "snapshot_release": "2026-11-12",
+  "scope": "All rated hospitals in the full input snapshot",
+  "comparison": [
+    {
+      "stars": 1,
+      "snapshot_n": 198,
+      "reference_n": 204,
+      "difference_n": -6
+    },
+    {
+      "stars": 2,
+      "snapshot_n": 659,
+      "reference_n": 670,
+      "difference_n": -11
+    },
+    {
+      "stars": 3,
+      "snapshot_n": 981,
+      "reference_n": 991,
+      "difference_n": -10
+    },
+    {
+      "stars": 4,
+      "snapshot_n": 944,
+      "reference_n": 953,
+      "difference_n": -9
+    },
+    {
+      "stars": 5,
+      "snapshot_n": 384,
+      "reference_n": 385,
+      "difference_n": -1
+    }
+  ],
+  "snapshot_rated_total": 3166,
+  "reference_rated_total": 3203,
+  "note": "A contextual check across different releases, not an equality test. Release and population differences may explain discrepancies; aggregate counts alone cannot establish why hospitals differ. The reference rated total is the sum of five star categories, not the page's N=4609."
+}

@@ -1,0 +1,39 @@
+column,missing_n,missing_percent
+Facility ID,0,0.0
+Facility Name,0,0.0
+Address,0,0.0
+City/Town,0,0.0
+State,0,0.0
+ZIP Code,0,0.0
+County/Parish,0,0.0
+Telephone Number,0,0.0
+Hospital Type,0,0.0
+Hospital Ownership,0,0.0
+Emergency Services,0,0.0
+Meets criteria for birthing friendly designation,0,0.0
+Hospital overall rating,2269,41.75
+Hospital overall rating footnote,0,0.0
+MORT Group Measure Count,880,16.19
+Count of Facility MORT Measures,1353,24.89
+Count of MORT Measures Better,1353,24.89
+Count of MORT Measures No Different,1353,24.89
+Count of MORT Measures Worse,1353,24.89
+MORT Group Footnote,0,0.0
+Safety Group Measure Count,880,16.19
+Count of Facility Safety Measures,2101,38.66
+Count of Safety Measures Better,2101,38.66
+Count of Safety Measures No Different,2101,38.66
+Count of Safety Measures Worse,2101,38.66
+Safety Group Footnote,0,0.0
+READM Group Measure Count,880,16.19
+Count of Facility READM Measures,1186,21.82
+Count of READM Measures Better,1186,21.82
+Count of READM Measures No Different,1186,21.82
+Count of READM Measures Worse,1186,21.82
+READM Group Footnote,0,0.0
+Pt Exp Group Measure Count,880,16.19
+Count of Facility Pt Exp Measures,1983,36.49
+Pt Exp Group Footnote,0,0.0
+TE Group Measure Count,880,16.19
+Count of Facility TE Measures,955,17.57
+TE Group Footnote,0,0.0

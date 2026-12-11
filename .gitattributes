@@ -1,0 +1,2 @@
+# Keep the official raw snapshot byte-for-byte, including its line endings.
+data/raw/*.csv -text
