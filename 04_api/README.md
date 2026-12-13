@@ -39,6 +39,10 @@ source .venv/bin/activate
 python 04_api/check_api.py
 ```
 
+The check compares floats with relative tolerance `1e-10` and zero absolute
+tolerance to allow platform roundoff. Counts, labels, structure, and booleans
+remain exact; tiny p-values cannot silently match zero.
+
 The check covers filters, pagination, null values, saved-result agreement,
 model details, and invalid parameters. It does not retrain models. Its expected
 counts and unavailable-model cases describe the current fixed snapshot and
@@ -199,8 +203,10 @@ Locally, the dashboard's `API_URL` defaults to `http://127.0.0.1:8000`. For sepa
 online services, set it to the API's public HTTPS base URL. Streamlit makes these
 HTTP requests on the server, so browser CORS configuration is not needed here.
 
-The API passed local checks. Online deployment is pending; no live URL has been
-verified. Follow the [Render guide](../DEPLOYMENT.md): Python 3.11 is selected by
+The API passed local checks. Its live base URL is
+[https://cms-hospital-api-cd55.onrender.com](https://cms-hospital-api-cd55.onrender.com), and `/health` responds correctly.
+The full online API check passed. Follow the [Render guide](../DEPLOYMENT.md): Python 3.11 is selected by
 the root `.python-version`, the API binds to `0.0.0.0:$PORT`, and `/health` is the
 health-check path. The API-check client allows 120 seconds for sleeping services.
-Record the actual live URL here after online verification.
+Run `python 04_api/check_api.py --url "https://cms-hospital-api-cd55.onrender.com"`
+to check all supported routes against the live service.

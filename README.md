@@ -8,7 +8,7 @@ This course project uses CMS hospital data to answer three questions:
 
 The project uses a fixed November 12, 2026 snapshot: 5,435 hospitals and 38 source
 columns. Acquisition, cleaning, and analysis are complete. The API and dashboard
-work locally; online deployment is pending.
+are deployed; online dashboard pages and controls have been checked.
 
 ## Project structure
 
@@ -60,8 +60,8 @@ The deployment environment must be verified separately.
 | 1. Acquire data | [Acquisition](01_data_acquisition/README.md) | Complete |
 | 2. Clean data | [Cleaning](02_data_cleaning/README.md) | Complete |
 | 3. Run analyses | [Analyses](03_analysis/README.md) | Complete |
-| 4. Build the API | [API guide](04_api/README.md) | Local checks passed |
-| 5. Build the dashboard | [Dashboard guide](05_dashboard/README.md) | Local pages and controls checked |
+| 4. Build the API | [API guide](04_api/README.md) | Local and online API checks passed |
+| 5. Build the dashboard | [Dashboard guide](05_dashboard/README.md) | Local and online pages/controls checked |
 | 6. Write the design document and prepare the defense | To be added | Planned |
 
 Follow the guides in order. If the raw snapshot is already present, skip download:
@@ -88,20 +88,16 @@ Both terminals must stay running. See each guide for verification commands.
 
 ## Online deployment
 
-Live API and dashboard URLs are not available yet. Follow the
-[Render deployment guide](DEPLOYMENT.md) to deploy both services from the same
-GitHub commit and verify them together. The dashboard must use the public API
-address through `API_URL`; it cannot use localhost for a separate service.
+- [Dashboard](https://cms-hospital-dashboard-onhg.onrender.com)
+- [API documentation](https://cms-hospital-api-cd55.onrender.com/docs)
+- [API health check](https://cms-hospital-api-cd55.onrender.com/health)
 
-Python 3.11 is selected by `.python-version`. Both services bind to `0.0.0.0`
-and Render's `$PORT`. Free services may sleep, so the dashboard allows 120 seconds
-per request and displays a waiting message. Cache duration remains 60 seconds.
-Local access alone does not satisfy the course's online requirement.
+The full online API check passed. The dashboard service health check passed, and its four pages and controls were
+manually checked online.
+Both services use Render; free services may take time to wake after inactivity.
+See the [deployment guide](DEPLOYMENT.md) for settings and verification.
 
 ## Next step
 
-Commit and push the deployment files, create the API service first, then create
-the dashboard service with its `API_URL`. Add the actual URLs here after online
-checks pass, then complete the design document and defense preparation.
-The findings describe associations within this snapshot, not causal effects or
-future hospital performance.
+Capture screenshots and complete the design document and defense preparation. The findings describe
+associations within this snapshot, not causal effects or future performance.

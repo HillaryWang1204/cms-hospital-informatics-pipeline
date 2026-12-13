@@ -103,8 +103,10 @@ tooltips, excluded groups, API expanders, and navigation. Capture screenshots
 after verifying the layout for the final design document.
 
 Local status: the dashboard runs, and all four pages and expanders have been
-manually checked. Online deployment and verification are pending.
+manually checked. The [online dashboard](https://cms-hospital-dashboard-onhg.onrender.com) is deployed
+and its service health check passed. All four pages and controls were manually
+checked online. These checks do not constitute load testing.
 
 Follow the [Render guide](../DEPLOYMENT.md) to deploy using Python 3.11 from the
 root `.python-version`. Set `API_URL` to the live API address and bind Streamlit
-to `0.0.0.0:$PORT`. Add the actual dashboard URL here after online verification.
+to `0.0.0.0:$PORT`. The deployed API is [https://cms-hospital-api-cd55.onrender.com](https://cms-hospital-api-cd55.onrender.com).

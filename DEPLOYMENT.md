@@ -13,7 +13,9 @@ See [Render's Python configuration](https://render.com/docs/python-version).
 Local analysis used Python 3.9. Deployment uses 3.11 so the constrained scientific
 packages can use compatible wheels. Build and online checks are still required;
 the two environments are not claimed to be identical. Record the actual deployed
-version and resolved dependencies after the first successful build.
+version and resolved dependencies after the first successful build. Numerical
+checks allow small relative float roundoff across environments while keeping
+counts and labels exact.
 
 ## Before creating services
 
@@ -37,10 +39,10 @@ Use the Free instance if available for the account. After deployment, open the
 assigned HTTPS URL followed by `/health` and `/docs`. Then run locally:
 
 ```bash
-python 04_api/check_api.py --url "https://YOUR-API-SERVICE.onrender.com"
+python 04_api/check_api.py --url "https://cms-hospital-api-cd55.onrender.com"
 ```
 
-Replace the example host with the real API URL. Do not deploy the API with the
+The URL above is the deployed API. Do not deploy the API with the
 local `127.0.0.1:8000` binding or `--reload`.
 
 ## Create the dashboard
@@ -75,4 +77,8 @@ After both services work:
 4. Add the live URLs to the root, API, and dashboard READMEs.
 5. Capture dashboard screenshots for the design document.
 
-Current status: deployment settings prepared; no live services or URLs verified.
+Current status: API deployed at [https://cms-hospital-api-cd55.onrender.com](https://cms-hospital-api-cd55.onrender.com);
+full online API checks passed.
+Dashboard: [https://cms-hospital-dashboard-onhg.onrender.com](https://cms-hospital-dashboard-onhg.onrender.com); service health check passed.
+All four dashboard pages and controls were manually checked online.
+Screenshots and final submission documentation remain to be completed.
