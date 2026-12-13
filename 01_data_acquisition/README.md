@@ -1,42 +1,60 @@
 # Step 1: Data acquisition
 
-[Back to project guide](../README.md)
+[Project guide](../README.md)
 
-## Fixed data snapshot
+## Purpose
 
-- Dataset: CMS Hospital General Information, `xubh-q36u`.
-- Release: November 12, 2026; modified: October 26, 2026.
-- Official filename: `Hospital_General_Information_2.csv`.
-- Size: 5,435 hospitals and 38 source columns.
-- SHA256: `ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559`.
-- [Dataset page](https://data.cms.gov/provider-data/dataset/xubh-q36u).
-- [CMS metadata API](https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u).
-- [Fixed CSV](https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv).
+Save one fixed CMS snapshot and record its source, size, and file hash. The raw
+file is kept unchanged for the rest of the project.
 
-Release, modification date, and static URL were checked against the CMS metadata
-API on December 11, 2026. That API describes the current release and may change.
-The script deliberately pins the static file and checks its hash so a later
-release cannot silently replace the study snapshot. The datastore CSV export can
-serialize quotes differently, so its byte hash is not the reference for this project.
+## Data source
 
-## Acquisition
+| Item | Value |
+| --- | --- |
+| Dataset | CMS Hospital General Information |
+| Dataset ID | `xubh-q36u` |
+| Release date | November 12, 2026 |
+| Modified date | October 26, 2026 |
+| Official filename | `Hospital_General_Information_2.csv` |
+| Size | 5,435 hospitals × 38 columns |
 
-For a fresh project with no saved snapshot:
+Sources: [dataset page](https://data.cms.gov/provider-data/dataset/xubh-q36u),
+[metadata API](https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u),
+and [fixed CSV](https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv).
+Dates and the file URL were checked against CMS metadata on December 11, 2026.
+The script uses the fixed URL because the latest CMS release may change.
+
+Expected SHA256:
+
+```text
+ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559
+```
+
+The hash identifies the exact file bytes. A separately exported CSV can contain
+the same records but have a different hash because of formatting.
+
+## Run
+
+From the project root, after the environment setup:
 
 ```bash
 python 01_data_acquisition/download.py
 ```
 
-If CMS returns HTTP 403, download the fixed CSV linked above in your browser.
-Import it with the actual local path, for example:
+If CMS returns HTTP 403, download the fixed CSV in a browser and import it:
 
 ```bash
 python 01_data_acquisition/download.py --file "/path/to/Hospital_General_Information_2.csv"
 ```
 
-Both routes check the same SHA256, required column names, and row field counts.
-They save `data/raw/hospital_general_information.csv` and
-`data/metadata/snapshot.json`. An existing snapshot is never overwritten.
-If these files already exist, skip acquisition and continue with cleaning.
-The import source is recorded as a filename, without the user's local path.
-Manual import time is recorded separately from the unknown browser download time.
+The script checks the hash, required columns, and field count in each row before
+saving. If a snapshot already exists, skip this step and proceed to cleaning.
+
+## Outputs
+
+- `data/raw/hospital_general_information.csv`: unchanged source file.
+- `data/metadata/snapshot.json`: source, dates, hash, dimensions, and column names.
+
+Existing files are not overwritten. Manual imports record the filename and import
+time; the browser download time is unknown. This is public hospital-level data,
+not patient records. Attribute CMS as the source; see [CMS data-use information](https://data.cms.gov/provider-data/topics/hospitals/about-data).

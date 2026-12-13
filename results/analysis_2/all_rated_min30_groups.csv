@@ -1,0 +1,6 @@
+group,rated_n,median_rating,included_in_test,exclusion_reason
+Federal,124,4.0,True,
+For-profit,516,3.0,True,
+Government,444,3.0,True,
+Non-profit,2079,3.0,True,
+Tribal,3,5.0,False,Below minimum rated group size

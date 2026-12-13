@@ -1,0 +1,421 @@
+{
+  "schema_version": "2.0",
+  "analysis": "rating_distribution",
+  "cohort": "all_rated",
+  "min_group_n": 30,
+  "allowed_groups": null,
+  "input_n": 5435,
+  "unrated_excluded_n": 2269,
+  "all_rated_n": 3166,
+  "outside_cohort_rated_n": 0,
+  "cohort_rated_n": 3166,
+  "group_excluded_n": 3,
+  "tested_n": 3163,
+  "tested_groups": [
+    "Federal",
+    "For-profit",
+    "Government",
+    "Non-profit"
+  ],
+  "group_summary": [
+    {
+      "group": "Federal",
+      "rated_n": 124,
+      "median_rating": 4.0,
+      "included_in_test": true,
+      "exclusion_reason": null
+    },
+    {
+      "group": "For-profit",
+      "rated_n": 516,
+      "median_rating": 3.0,
+      "included_in_test": true,
+      "exclusion_reason": null
+    },
+    {
+      "group": "Government",
+      "rated_n": 444,
+      "median_rating": 3.0,
+      "included_in_test": true,
+      "exclusion_reason": null
+    },
+    {
+      "group": "Non-profit",
+      "rated_n": 2079,
+      "median_rating": 3.0,
+      "included_in_test": true,
+      "exclusion_reason": null
+    },
+    {
+      "group": "Tribal",
+      "rated_n": 3,
+      "median_rating": 5.0,
+      "included_in_test": false,
+      "exclusion_reason": "Below minimum rated group size"
+    }
+  ],
+  "distribution": [
+    {
+      "group": "Federal",
+      "stars": 1,
+      "hospital_n": 0,
+      "group_rated_n": 124,
+      "percent": 0.0,
+      "included_in_test": true
+    },
+    {
+      "group": "Federal",
+      "stars": 2,
+      "hospital_n": 12,
+      "group_rated_n": 124,
+      "percent": 9.67741935483871,
+      "included_in_test": true
+    },
+    {
+      "group": "Federal",
+      "stars": 3,
+      "hospital_n": 21,
+      "group_rated_n": 124,
+      "percent": 16.93548387096774,
+      "included_in_test": true
+    },
+    {
+      "group": "Federal",
+      "stars": 4,
+      "hospital_n": 41,
+      "group_rated_n": 124,
+      "percent": 33.064516129032256,
+      "included_in_test": true
+    },
+    {
+      "group": "Federal",
+      "stars": 5,
+      "hospital_n": 50,
+      "group_rated_n": 124,
+      "percent": 40.32258064516129,
+      "included_in_test": true
+    },
+    {
+      "group": "For-profit",
+      "stars": 1,
+      "hospital_n": 51,
+      "group_rated_n": 516,
+      "percent": 9.883720930232558,
+      "included_in_test": true
+    },
+    {
+      "group": "For-profit",
+      "stars": 2,
+      "hospital_n": 170,
+      "group_rated_n": 516,
+      "percent": 32.945736434108525,
+      "included_in_test": true
+    },
+    {
+      "group": "For-profit",
+      "stars": 3,
+      "hospital_n": 149,
+      "group_rated_n": 516,
+      "percent": 28.875968992248062,
+      "included_in_test": true
+    },
+    {
+      "group": "For-profit",
+      "stars": 4,
+      "hospital_n": 117,
+      "group_rated_n": 516,
+      "percent": 22.674418604651162,
+      "included_in_test": true
+    },
+    {
+      "group": "For-profit",
+      "stars": 5,
+      "hospital_n": 29,
+      "group_rated_n": 516,
+      "percent": 5.62015503875969,
+      "included_in_test": true
+    },
+    {
+      "group": "Government",
+      "stars": 1,
+      "hospital_n": 45,
+      "group_rated_n": 444,
+      "percent": 10.135135135135135,
+      "included_in_test": true
+    },
+    {
+      "group": "Government",
+      "stars": 2,
+      "hospital_n": 117,
+      "group_rated_n": 444,
+      "percent": 26.35135135135135,
+      "included_in_test": true
+    },
+    {
+      "group": "Government",
+      "stars": 3,
+      "hospital_n": 143,
+      "group_rated_n": 444,
+      "percent": 32.207207207207205,
+      "included_in_test": true
+    },
+    {
+      "group": "Government",
+      "stars": 4,
+      "hospital_n": 107,
+      "group_rated_n": 444,
+      "percent": 24.0990990990991,
+      "included_in_test": true
+    },
+    {
+      "group": "Government",
+      "stars": 5,
+      "hospital_n": 32,
+      "group_rated_n": 444,
+      "percent": 7.207207207207207,
+      "included_in_test": true
+    },
+    {
+      "group": "Non-profit",
+      "stars": 1,
+      "hospital_n": 102,
+      "group_rated_n": 2079,
+      "percent": 4.9062049062049065,
+      "included_in_test": true
+    },
+    {
+      "group": "Non-profit",
+      "stars": 2,
+      "hospital_n": 360,
+      "group_rated_n": 2079,
+      "percent": 17.316017316017316,
+      "included_in_test": true
+    },
+    {
+      "group": "Non-profit",
+      "stars": 3,
+      "hospital_n": 667,
+      "group_rated_n": 2079,
+      "percent": 32.082732082732086,
+      "included_in_test": true
+    },
+    {
+      "group": "Non-profit",
+      "stars": 4,
+      "hospital_n": 679,
+      "group_rated_n": 2079,
+      "percent": 32.65993265993266,
+      "included_in_test": true
+    },
+    {
+      "group": "Non-profit",
+      "stars": 5,
+      "hospital_n": 271,
+      "group_rated_n": 2079,
+      "percent": 13.035113035113035,
+      "included_in_test": true
+    },
+    {
+      "group": "Tribal",
+      "stars": 1,
+      "hospital_n": 0,
+      "group_rated_n": 3,
+      "percent": 0.0,
+      "included_in_test": false
+    },
+    {
+      "group": "Tribal",
+      "stars": 2,
+      "hospital_n": 0,
+      "group_rated_n": 3,
+      "percent": 0.0,
+      "included_in_test": false
+    },
+    {
+      "group": "Tribal",
+      "stars": 3,
+      "hospital_n": 1,
+      "group_rated_n": 3,
+      "percent": 33.333333333333336,
+      "included_in_test": false
+    },
+    {
+      "group": "Tribal",
+      "stars": 4,
+      "hospital_n": 0,
+      "group_rated_n": 3,
+      "percent": 0.0,
+      "included_in_test": false
+    },
+    {
+      "group": "Tribal",
+      "stars": 5,
+      "hospital_n": 2,
+      "group_rated_n": 3,
+      "percent": 66.66666666666667,
+      "included_in_test": false
+    }
+  ],
+  "statistics": {
+    "method": "Kruskal-Wallis",
+    "h_statistic": 187.14185707880554,
+    "dof": 3,
+    "p_value": 2.5292394498084145e-40,
+    "p_value_display": "< 0.001",
+    "p_value_note": "Asymptotic chi-square tail probability.",
+    "tie_correction": true,
+    "retained_unique_rating_values": 5,
+    "epsilon_squared": 0.059184648032512825,
+    "epsilon_squared_formula": "H / (tested_n - 1)",
+    "epsilon_squared_note": "Rank-based global effect size; not causal explained variance of numeric star ratings. No universal magnitude label is assigned."
+  },
+  "pairwise": [
+    {
+      "group_a": "Federal",
+      "group_b": "For-profit",
+      "n_a": 124,
+      "n_b": 516,
+      "u_a": 50481.0,
+      "raw_p_value": 6.329354959751876e-25,
+      "probability_a_gt_b_ties_half": 0.7889628657164292,
+      "rank_biserial_a_minus_b": 0.5779257314328583,
+      "holm_p_value": 3.7976129758511256e-24,
+      "reject_holm": true
+    },
+    {
+      "group_a": "Federal",
+      "group_b": "Government",
+      "n_a": 124,
+      "n_b": 444,
+      "u_a": 42244.0,
+      "raw_p_value": 6.673911750733978e-21,
+      "probability_a_gt_b_ties_half": 0.7672914850334205,
+      "rank_biserial_a_minus_b": 0.534582970066841,
+      "holm_p_value": 2.6695647002935913e-20,
+      "reject_holm": true
+    },
+    {
+      "group_a": "Federal",
+      "group_b": "Non-profit",
+      "n_a": 124,
+      "n_b": 2079,
+      "u_a": 177473.0,
+      "raw_p_value": 2.2443535353507193e-13,
+      "probability_a_gt_b_ties_half": 0.6884241803596642,
+      "rank_biserial_a_minus_b": 0.3768483607193285,
+      "holm_p_value": 6.733060606052158e-13,
+      "reject_holm": true
+    },
+    {
+      "group_a": "For-profit",
+      "group_b": "Government",
+      "n_a": 516,
+      "n_b": 444,
+      "u_a": 107890.5,
+      "raw_p_value": 0.107066892176553,
+      "probability_a_gt_b_ties_half": 0.4709236853132202,
+      "rank_biserial_a_minus_b": -0.05815262937355958,
+      "holm_p_value": 0.107066892176553,
+      "reject_holm": false
+    },
+    {
+      "group_a": "For-profit",
+      "group_b": "Non-profit",
+      "n_a": 516,
+      "n_b": 2079,
+      "u_a": 397246.5,
+      "raw_p_value": 2.7500881742953684e-21,
+      "probability_a_gt_b_ties_half": 0.37030185576697205,
+      "rank_biserial_a_minus_b": -0.2593962884660559,
+      "holm_p_value": 1.3750440871476843e-20,
+      "reject_holm": true
+    },
+    {
+      "group_a": "Government",
+      "group_b": "Non-profit",
+      "n_a": 444,
+      "n_b": 2079,
+      "u_a": 368367.0,
+      "raw_p_value": 3.8877250035700735e-12,
+      "probability_a_gt_b_ties_half": 0.39906464906464906,
+      "rank_biserial_a_minus_b": -0.20187070187070189,
+      "holm_p_value": 7.775450007140147e-12,
+      "reject_holm": true
+    }
+  ],
+  "pairwise_status": "Completed after significant global test",
+  "pairwise_settings": {
+    "method": "Two-sided asymptotic Mann-Whitney U",
+    "tie_correction": true,
+    "continuity_correction": true,
+    "global_test_gate_alpha": 0.05,
+    "adjustment": "Holm",
+    "family": "All retained ownership pairs within this result; no correction across sensitivity samples",
+    "effect_direction": "A versus B as labeled; probability = P(A>B) + 0.5*P(A=B); rank-biserial = 2*probability - 1"
+  },
+  "ownership_type_composition": [
+    {
+      "ownership_group": "Federal",
+      "Hospital Type": "Acute Care - Veterans Administration",
+      "rated_n": 112
+    },
+    {
+      "ownership_group": "Federal",
+      "Hospital Type": "Acute Care Hospitals",
+      "rated_n": 11
+    },
+    {
+      "ownership_group": "Federal",
+      "Hospital Type": "Critical Access Hospitals",
+      "rated_n": 1
+    },
+    {
+      "ownership_group": "For-profit",
+      "Hospital Type": "Acute Care Hospitals",
+      "rated_n": 502
+    },
+    {
+      "ownership_group": "For-profit",
+      "Hospital Type": "Critical Access Hospitals",
+      "rated_n": 14
+    },
+    {
+      "ownership_group": "Government",
+      "Hospital Type": "Acute Care Hospitals",
+      "rated_n": 341
+    },
+    {
+      "ownership_group": "Government",
+      "Hospital Type": "Critical Access Hospitals",
+      "rated_n": 103
+    },
+    {
+      "ownership_group": "Non-profit",
+      "Hospital Type": "Acute Care Hospitals",
+      "rated_n": 1798
+    },
+    {
+      "ownership_group": "Non-profit",
+      "Hospital Type": "Critical Access Hospitals",
+      "rated_n": 281
+    },
+    {
+      "ownership_group": "Tribal",
+      "Hospital Type": "Acute Care Hospitals",
+      "rated_n": 2
+    },
+    {
+      "ownership_group": "Tribal",
+      "Hospital Type": "Critical Access Hospitals",
+      "rated_n": 1
+    }
+  ],
+  "warnings": [
+    "Only rated hospitals are studied. Analysis 1 shows ownership-related rating availability; selection into the rated sample may distort ownership comparisons.",
+    "This is an unadjusted rank comparison, not a causal ownership effect. Without similar distribution shapes, do not interpret it solely as a test of medians.",
+    "A global test does not identify which pairs of ownership groups differ.",
+    "Hospital independence is assumed; shared health systems may weaken this assumption.",
+    "Federal includes many VA hospitals; do not interpret its rating distribution as a causal federal-ownership effect. Check ownership_type_composition for membership."
+  ],
+  "generated_at_utc": "2026-12-13T05:02:15.445653+00:00"
+}

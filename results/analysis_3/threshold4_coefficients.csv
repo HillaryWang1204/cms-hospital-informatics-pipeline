@@ -1,0 +1,16 @@
+feature,category,coefficient,rated_n,high_n,sparse_n_lt_30
+Hospital Type,Acute Care - Veterans Administration,1.0948918733185453,112,87,False
+Hospital Type,Acute Care Hospitals,-0.5088114415966691,2654,1067,False
+Hospital Type,Critical Access Hospitals,-0.4617823499409123,400,174,False
+ownership_group,Federal,0.13180371117602846,124,91,False
+ownership_group,For-profit,-0.3798203324636803,516,146,False
+ownership_group,Government,-0.2887182372583947,444,139,False
+ownership_group,Non-profit,0.32658729275560805,2079,950,False
+ownership_group,Tribal,0.33444564757126166,3,2,True
+Emergency Services,No,0.27986628030141636,149,78,False
+Emergency Services,Yes,-0.1555681985204056,3017,1250,False
+region,Midwest,0.445806668664115,851,407,False
+region,Northeast,0.10113730232678618,477,197,False
+region,South,0.1436649885397019,1185,442,False
+region,Territories,-0.9063030909492589,10,1,True
+region,West,0.339992213199023,643,281,False

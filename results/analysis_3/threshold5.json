@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "analysis": "high_rating_classification",
+  "threshold": 5,
+  "cohort": "all_rated",
+  "decision_cutoff": 0.5,
+  "input_n": 5435,
+  "unrated_excluded_n": 2269,
+  "outside_cohort_rated_n": 0,
+  "rated_n": 3166,
+  "high_n": 384,
+  "other_n": 2782,
+  "high_percent": 12.128869235628553,
+  "structural_features": [
+    "Hospital Type",
+    "ownership_group",
+    "Emergency Services",
+    "region"
+  ],
+  "added_rating_derived_features": [
+    "Count of MORT Measures Better",
+    "Count of Safety Measures Better",
+    "Count of READM Measures Better"
+  ],
+  "rating_feature_missing_n": {
+    "Count of MORT Measures Better": 3,
+    "Count of Safety Measures Better": 209,
+    "Count of READM Measures Better": 1
+  },
+  "cv": {
+    "folds": 5,
+    "seed": 42,
+    "shuffle": true,
+    "sort_before_split": "Facility ID",
+    "same_splits_for_all_models": true
+  },
+  "model_settings": {
+    "penalty": "l2",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000
+  },
+  "fold_metrics": [
+    {
+      "model": "majority_baseline",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8785488958990536,
+      "average_precision": 0.12145110410094637,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.63860197253375,
+      "balanced_accuracy": 0.5946629671943855,
+      "accuracy": 0.5630914826498423,
+      "average_precision": 0.2331244292542682,
+      "iterations": 21
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.7956352444682786,
+      "balanced_accuracy": 0.7308400755438458,
+      "accuracy": 0.7728706624605678,
+      "average_precision": 0.4437679907259209,
+      "iterations": 37
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 308,
+      "test_high_n": 76,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8799368088467614,
+      "average_precision": 0.12006319115323855,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 308,
+      "test_high_n": 76,
+      "auc": 0.6852499291316262,
+      "balanced_accuracy": 0.634437305111972,
+      "accuracy": 0.5766192733017378,
+      "average_precision": 0.28548959413363323,
+      "iterations": 26
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 308,
+      "test_high_n": 76,
+      "auc": 0.8512590947746386,
+      "balanced_accuracy": 0.7894146272323538,
+      "accuracy": 0.7993680884676145,
+      "average_precision": 0.5254968507048602,
+      "iterations": 37
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8783570300157978,
+      "average_precision": 0.12164296998420221,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.6475871251051106,
+      "balanced_accuracy": 0.5699803793328972,
+      "accuracy": 0.5197472353870458,
+      "average_precision": 0.27627865797809686,
+      "iterations": 15
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.7866369242268524,
+      "balanced_accuracy": 0.723255162104083,
+      "accuracy": 0.7693522906793049,
+      "average_precision": 0.4557993052953431,
+      "iterations": 34
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8783570300157978,
+      "average_precision": 0.12164296998420221,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.6529010557787537,
+      "balanced_accuracy": 0.6020508268709708,
+      "accuracy": 0.5466034755134281,
+      "average_precision": 0.25439615973642316,
+      "iterations": 21
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.7866836401009063,
+      "balanced_accuracy": 0.7196580398019248,
+      "accuracy": 0.7630331753554502,
+      "average_precision": 0.4065173980390331,
+      "iterations": 35
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8783570300157978,
+      "average_precision": 0.12164296998420221,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.5749439409511351,
+      "balanced_accuracy": 0.5447070914696814,
+      "accuracy": 0.5244865718799369,
+      "average_precision": 0.15398190197831851,
+      "iterations": 28
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 307,
+      "test_high_n": 77,
+      "auc": 0.756762122769317,
+      "balanced_accuracy": 0.7028753620480239,
+      "accuracy": 0.7630331753554502,
+      "average_precision": 0.35178788543952805,
+      "iterations": 35
+    }
+  ],
+  "summary": [
+    {
+      "model": "majority_baseline",
+      "mean_fold_auc": 0.5,
+      "sd_fold_auc": 0.0,
+      "mean_fold_balanced_accuracy": 0.5,
+      "sd_fold_balanced_accuracy": 0.0,
+      "mean_fold_accuracy": 0.8787113589586417,
+      "mean_fold_average_precision": 0.12128864104135831,
+      "sd_fold_average_precision": 0.0006900667853972685,
+      "pooled_oof_auc": 0.4987423803318955,
+      "pooled_oof_balanced_accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          2782,
+          0
+        ],
+        [
+          384,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "structural",
+      "mean_fold_auc": 0.6398568047000751,
+      "sd_fold_auc": 0.040328961582467286,
+      "mean_fold_balanced_accuracy": 0.5891677139959814,
+      "sd_fold_balanced_accuracy": 0.033876278764692375,
+      "mean_fold_accuracy": 0.5461096077463982,
+      "mean_fold_average_precision": 0.24065414861614798,
+      "sd_fold_average_precision": 0.05252842259809956,
+      "pooled_oof_auc": 0.6322826803259047,
+      "pooled_oof_balanced_accuracy": 0.5890920800383417,
+      "confusion_matrix": [
+        [
+          1481,
+          1301
+        ],
+        [
+          136,
+          248
+        ]
+      ]
+    },
+    {
+      "model": "rating_derived_comparison",
+      "mean_fold_auc": 0.7953954052679986,
+      "sd_fold_auc": 0.03451791450549224,
+      "mean_fold_balanced_accuracy": 0.7332086533460462,
+      "sd_fold_balanced_accuracy": 0.03304361261125214,
+      "mean_fold_accuracy": 0.7735314784636775,
+      "mean_fold_average_precision": 0.4366738860409371,
+      "sd_fold_average_precision": 0.06407158867497012,
+      "pooled_oof_auc": 0.7934517658159598,
+      "pooled_oof_balanced_accuracy": 0.7330860217469446,
+      "confusion_matrix": [
+        [
+          2188,
+          594
+        ],
+        [
+          123,
+          261
+        ]
+      ]
+    }
+  ],
+  "paired_fold_differences": [
+    {
+      "fold": 1,
+      "auc_comparison_minus_structural": 0.15703327193452865,
+      "balanced_accuracy_comparison_minus_structural": 0.13617710834946029
+    },
+    {
+      "fold": 2,
+      "auc_comparison_minus_structural": 0.16600916564301238,
+      "balanced_accuracy_comparison_minus_structural": 0.15497732212038173
+    },
+    {
+      "fold": 3,
+      "auc_comparison_minus_structural": 0.13904979912174176,
+      "balanced_accuracy_comparison_minus_structural": 0.15327478277118578
+    },
+    {
+      "fold": 4,
+      "auc_comparison_minus_structural": 0.13378258432215262,
+      "balanced_accuracy_comparison_minus_structural": 0.117607212930954
+    },
+    {
+      "fold": 5,
+      "auc_comparison_minus_structural": 0.18181818181818188,
+      "balanced_accuracy_comparison_minus_structural": 0.15816827057834248
+    }
+  ],
+  "diagnostics": null,
+  "warnings": [
+    "Cross-sectional classification among rated hospitals, not future prediction or causal inference.",
+    "Rating-derived fields share information with the outcome; comparison performance does not validate the structural model.",
+    "Class weighting is used; output scores are not established as calibrated probabilities.",
+    "Hospital type and ownership overlap, particularly for VA; coefficients are not unique causal contributions.",
+    "Rating availability differs by hospital characteristics; rated-only results may be affected by selection.",
+    "Random hospital folds do not separate health systems, geography, or time; generalization to those settings is untested.",
+    "Fold SD is descriptive variability, not a confidence interval. No hyperparameter tuning or threshold selection was performed."
+  ],
+  "generated_at_utc": "2026-12-13T05:20:35.378020+00:00",
+  "detail_files": {
+    "oof": "threshold5_oof.csv",
+    "roc": "threshold5_roc.csv"
+  }
+}

@@ -1,0 +1,1065 @@
+{
+  "schema_version": "2.0",
+  "analysis": "high_rating_classification",
+  "threshold": 4,
+  "cohort": "all_rated",
+  "decision_cutoff": 0.5,
+  "input_n": 5435,
+  "unrated_excluded_n": 2269,
+  "outside_cohort_rated_n": 0,
+  "rated_n": 3166,
+  "high_n": 1328,
+  "other_n": 1838,
+  "high_percent": 41.94567277321541,
+  "structural_features": [
+    "Hospital Type",
+    "ownership_group",
+    "Emergency Services",
+    "region"
+  ],
+  "added_rating_derived_features": [
+    "Count of MORT Measures Better",
+    "Count of Safety Measures Better",
+    "Count of READM Measures Better"
+  ],
+  "rating_feature_missing_n": {
+    "Count of MORT Measures Better": 3,
+    "Count of Safety Measures Better": 209,
+    "Count of READM Measures Better": 1
+  },
+  "cv": {
+    "folds": 5,
+    "seed": 42,
+    "shuffle": true,
+    "sort_before_split": "Facility ID",
+    "same_splits_for_all_models": true
+  },
+  "model_settings": {
+    "penalty": "l2",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000
+  },
+  "fold_metrics": [
+    {
+      "model": "majority_baseline",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.580441640378549,
+      "average_precision": 0.4195583596214511,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.5924270594965675,
+      "balanced_accuracy": 0.551252451781628,
+      "accuracy": 0.5347003154574133,
+      "average_precision": 0.5243330294472963,
+      "iterations": 22
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 1,
+      "train_n": 2532,
+      "test_n": 634,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.7317189032363517,
+      "balanced_accuracy": 0.6778154625694671,
+      "accuracy": 0.6798107255520505,
+      "average_precision": 0.6917940792125947,
+      "iterations": 28
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5797788309636651,
+      "average_precision": 0.42022116903633494,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.6311743254594252,
+      "balanced_accuracy": 0.5711263854459036,
+      "accuracy": 0.5560821484992101,
+      "average_precision": 0.5408954511480192,
+      "iterations": 23
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 2,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.7503585257421483,
+      "balanced_accuracy": 0.6752729917436644,
+      "accuracy": 0.684044233807267,
+      "average_precision": 0.6899083063416735,
+      "iterations": 23
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5797788309636651,
+      "average_precision": 0.42022116903633494,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.6062823953617013,
+      "balanced_accuracy": 0.5553307656061134,
+      "accuracy": 0.5497630331753555,
+      "average_precision": 0.509125665183538,
+      "iterations": 14
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 3,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1062,
+      "test_high_n": 266,
+      "auc": 0.7370674643010796,
+      "balanced_accuracy": 0.6818954743807748,
+      "accuracy": 0.693522906793049,
+      "average_precision": 0.6640771284076394,
+      "iterations": 31
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5813586097946287,
+      "average_precision": 0.4186413902053712,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.6051015176374078,
+      "balanced_accuracy": 0.5583777686628384,
+      "accuracy": 0.5497630331753555,
+      "average_precision": 0.5317244808109635,
+      "iterations": 16
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 4,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.7430168170631666,
+      "balanced_accuracy": 0.6579419606234618,
+      "accuracy": 0.669826224328594,
+      "average_precision": 0.6822665349201249,
+      "iterations": 26
+    },
+    {
+      "model": "majority_baseline",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5813586097946287,
+      "average_precision": 0.4186413902053712,
+      "iterations": null
+    },
+    {
+      "model": "structural",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.5836341263330599,
+      "balanced_accuracy": 0.5393611566858081,
+      "accuracy": 0.5387045813586098,
+      "average_precision": 0.5069605542594381,
+      "iterations": 14
+    },
+    {
+      "model": "rating_derived_comparison",
+      "fold": 5,
+      "train_n": 2533,
+      "test_n": 633,
+      "train_high_n": 1063,
+      "test_high_n": 265,
+      "auc": 0.7192883511074651,
+      "balanced_accuracy": 0.662320549630845,
+      "accuracy": 0.6761453396524486,
+      "average_precision": 0.6773689466125158,
+      "iterations": 24
+    }
+  ],
+  "summary": [
+    {
+      "model": "majority_baseline",
+      "mean_fold_auc": 0.5,
+      "sd_fold_auc": 0.0,
+      "mean_fold_balanced_accuracy": 0.5,
+      "sd_fold_balanced_accuracy": 0.0,
+      "mean_fold_accuracy": 0.5805433043790273,
+      "mean_fold_average_precision": 0.41945669562097265,
+      "sd_fold_average_precision": 0.0007919312811100923,
+      "pooled_oof_auc": 0.49922158711013803,
+      "pooled_oof_balanced_accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          1838,
+          0
+        ],
+        [
+          1328,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "structural",
+      "mean_fold_auc": 0.6037238848576324,
+      "sd_fold_auc": 0.017980456043451252,
+      "mean_fold_balanced_accuracy": 0.5550897056364583,
+      "sd_fold_balanced_accuracy": 0.011512562018557132,
+      "mean_fold_accuracy": 0.5458026223331888,
+      "mean_fold_average_precision": 0.5226078361698511,
+      "sd_fold_average_precision": 0.014552772318657228,
+      "pooled_oof_auc": 0.6020536170798538,
+      "pooled_oof_balanced_accuracy": 0.5551157295121727,
+      "confusion_matrix": [
+        [
+          914,
+          924
+        ],
+        [
+          514,
+          814
+        ]
+      ]
+    },
+    {
+      "model": "rating_derived_comparison",
+      "mean_fold_auc": 0.7362900122900423,
+      "sd_fold_auc": 0.01176572273369942,
+      "mean_fold_balanced_accuracy": 0.6710492877896426,
+      "sd_fold_balanced_accuracy": 0.010359216368748175,
+      "mean_fold_accuracy": 0.6806698860266819,
+      "mean_fold_average_precision": 0.6810829990989097,
+      "sd_fold_average_precision": 0.011146836614158209,
+      "pooled_oof_auc": 0.7353900094392806,
+      "pooled_oof_balanced_accuracy": 0.6710656554400409,
+      "confusion_matrix": [
+        [
+          1343,
+          495
+        ],
+        [
+          516,
+          812
+        ]
+      ]
+    }
+  ],
+  "paired_fold_differences": [
+    {
+      "fold": 1,
+      "auc_comparison_minus_structural": 0.1392918437397842,
+      "balanced_accuracy_comparison_minus_structural": 0.12656301078783916
+    },
+    {
+      "fold": 2,
+      "auc_comparison_minus_structural": 0.11918420028272314,
+      "balanced_accuracy_comparison_minus_structural": 0.10414660629776085
+    },
+    {
+      "fold": 3,
+      "auc_comparison_minus_structural": 0.13078506893937836,
+      "balanced_accuracy_comparison_minus_structural": 0.12656470877466142
+    },
+    {
+      "fold": 4,
+      "auc_comparison_minus_structural": 0.13791529942575875,
+      "balanced_accuracy_comparison_minus_structural": 0.09956419196062338
+    },
+    {
+      "fold": 5,
+      "auc_comparison_minus_structural": 0.13565422477440525,
+      "balanced_accuracy_comparison_minus_structural": 0.12295939294503688
+    }
+  ],
+  "diagnostics": {
+    "ablation_summary": [
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "mean_fold_auc": 0.5331298152448322,
+        "sd_fold_auc": 0.009822529881351324,
+        "mean_auc_minus_full": -0.0705940696128001
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "mean_fold_auc": 0.6049247838055741,
+        "sd_fold_auc": 0.02040361440342278,
+        "mean_auc_minus_full": 0.0012008989479418198
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "mean_fold_auc": 0.5917282231409597,
+        "sd_fold_auc": 0.010492645945039694,
+        "mean_auc_minus_full": -0.011995661716672545
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "mean_fold_auc": 0.5777022499782314,
+        "sd_fold_auc": 0.027171647078017818,
+        "mean_auc_minus_full": -0.026021634879401033
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "mean_fold_auc": 0.5100510411162347,
+        "sd_fold_auc": 0.012944506957313804,
+        "mean_auc_minus_full": -0.09367284374139771
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "mean_fold_auc": 0.599445347998455,
+        "sd_fold_auc": 0.01806252418451527,
+        "mean_auc_minus_full": -0.004278536859177362
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "mean_fold_auc": 0.549819040864775,
+        "sd_fold_auc": 0.02497971074995594,
+        "mean_auc_minus_full": -0.05390484399285735
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "mean_fold_auc": 0.5987395946128047,
+        "sd_fold_auc": 0.019744434626331422,
+        "mean_auc_minus_full": -0.004984290244827605
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "mean_fold_auc": 0.593207259567713,
+        "sd_fold_auc": 0.01262379167121367,
+        "mean_auc_minus_full": -0.010516625289919323
+      }
+    ],
+    "ablation_folds": [
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "fold": 1,
+        "auc": 0.5384572164105917,
+        "auc_minus_full": -0.053969843085975744,
+        "iterations": 7
+      },
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "fold": 2,
+        "auc": 0.5328665669623651,
+        "auc_minus_full": -0.09830775849706008,
+        "iterations": 7
+      },
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "fold": 3,
+        "auc": 0.5186023642211797,
+        "auc_minus_full": -0.08768003114052159,
+        "iterations": 7
+      },
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "fold": 4,
+        "auc": 0.544990771123872,
+        "auc_minus_full": -0.06011074651353587,
+        "iterations": 7
+      },
+      {
+        "variant": "only: Hospital Type",
+        "features": [
+          "Hospital Type"
+        ],
+        "fold": 5,
+        "auc": 0.5307321575061527,
+        "auc_minus_full": -0.05290196882690723,
+        "iterations": 7
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 1,
+        "auc": 0.5916200147106897,
+        "auc_minus_full": -0.0008070447858777863,
+        "iterations": 17
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 2,
+        "auc": 0.630462395771445,
+        "auc_minus_full": -0.0007119296879801729,
+        "iterations": 28
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 3,
+        "auc": 0.6191381041158756,
+        "auc_minus_full": 0.0128557087541743,
+        "iterations": 17
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 4,
+        "auc": 0.6036248974569319,
+        "auc_minus_full": -0.001476620180475896,
+        "iterations": 17
+      },
+      {
+        "variant": "without: Hospital Type",
+        "features": [
+          "ownership_group",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 5,
+        "auc": 0.5797785069729285,
+        "auc_minus_full": -0.003855619360131346,
+        "iterations": 17
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "fold": 1,
+        "auc": 0.5845609267734554,
+        "auc_minus_full": -0.007866132723112096,
+        "iterations": 15
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "fold": 2,
+        "auc": 0.6049763373010182,
+        "auc_minus_full": -0.026197988158407015,
+        "iterations": 16
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "fold": 3,
+        "auc": 0.597964598143861,
+        "auc_minus_full": -0.008317797217840206,
+        "iterations": 7
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "fold": 4,
+        "auc": 0.5925963904840033,
+        "auc_minus_full": -0.012505127153404572,
+        "iterations": 7
+      },
+      {
+        "variant": "only: ownership_group",
+        "features": [
+          "ownership_group"
+        ],
+        "fold": 5,
+        "auc": 0.578542863002461,
+        "auc_minus_full": -0.005091263330598839,
+        "iterations": 14
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 1,
+        "auc": 0.5618410836874796,
+        "auc_minus_full": -0.03058597580908784,
+        "iterations": 17
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 2,
+        "auc": 0.6036856446292843,
+        "auc_minus_full": -0.027488680830140888,
+        "iterations": 18
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 3,
+        "auc": 0.5838181967179529,
+        "auc_minus_full": -0.02246419864374838,
+        "iterations": 18
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 4,
+        "auc": 0.6000563986874486,
+        "auc_minus_full": -0.005045118949959182,
+        "iterations": 17
+      },
+      {
+        "variant": "without: ownership_group",
+        "features": [
+          "Hospital Type",
+          "Emergency Services",
+          "region"
+        ],
+        "fold": 5,
+        "auc": 0.539109926168991,
+        "auc_minus_full": -0.04452420016406888,
+        "iterations": 18
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "fold": 1,
+        "auc": 0.4972621771820856,
+        "auc_minus_full": -0.09516488231448189,
+        "iterations": 4
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "fold": 2,
+        "auc": 0.5314888037532524,
+        "auc_minus_full": -0.09968552170617284,
+        "iterations": 3
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "fold": 3,
+        "auc": 0.5040001229231116,
+        "auc_minus_full": -0.10228227243858967,
+        "iterations": 4
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "fold": 4,
+        "auc": 0.5068652584085316,
+        "auc_minus_full": -0.09823625922887624,
+        "iterations": 3
+      },
+      {
+        "variant": "only: Emergency Services",
+        "features": [
+          "Emergency Services"
+        ],
+        "fold": 5,
+        "auc": 0.510638843314192,
+        "auc_minus_full": -0.07299528301886793,
+        "iterations": 3
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "fold": 1,
+        "auc": 0.5971058761033018,
+        "auc_minus_full": 0.004678816606734304,
+        "iterations": 14
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "fold": 2,
+        "auc": 0.6204185531949765,
+        "auc_minus_full": -0.010755772264448682,
+        "iterations": 23
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "fold": 3,
+        "auc": 0.6071633443281228,
+        "auc_minus_full": 0.0008809489664215464,
+        "iterations": 16
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "fold": 4,
+        "auc": 0.6013176784249386,
+        "auc_minus_full": -0.0037838392124692755,
+        "iterations": 15
+      },
+      {
+        "variant": "without: Emergency Services",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "region"
+        ],
+        "fold": 5,
+        "auc": 0.5712212879409352,
+        "auc_minus_full": -0.012412838392124703,
+        "iterations": 15
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "fold": 1,
+        "auc": 0.5289616704805491,
+        "auc_minus_full": -0.06346538901601839,
+        "iterations": 10
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "fold": 2,
+        "auc": 0.5707166417405912,
+        "auc_minus_full": -0.06045768371883398,
+        "iterations": 10
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "fold": 3,
+        "auc": 0.5623988445227509,
+        "auc_minus_full": -0.04388355083895035,
+        "iterations": 10
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "fold": 4,
+        "auc": 0.5698369565217392,
+        "auc_minus_full": -0.03526456111566867,
+        "iterations": 9
+      },
+      {
+        "variant": "only: region",
+        "features": [
+          "region"
+        ],
+        "fold": 5,
+        "auc": 0.5171810910582445,
+        "auc_minus_full": -0.06645303527481539,
+        "iterations": 9
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "fold": 1,
+        "auc": 0.5800046992481203,
+        "auc_minus_full": -0.012422360248447228,
+        "iterations": 12
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "fold": 2,
+        "auc": 0.6301397226035115,
+        "auc_minus_full": -0.0010346028559137244,
+        "iterations": 13
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "fold": 3,
+        "auc": 0.5868400565446313,
+        "auc_minus_full": -0.019442338817069915,
+        "iterations": 15
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "fold": 4,
+        "auc": 0.6047015996718623,
+        "auc_minus_full": -0.0003999179655455043,
+        "iterations": 15
+      },
+      {
+        "variant": "without: region",
+        "features": [
+          "Hospital Type",
+          "ownership_group",
+          "Emergency Services"
+        ],
+        "fold": 5,
+        "auc": 0.5920118949958982,
+        "auc_minus_full": 0.008377768662838347,
+        "iterations": 14
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "fold": 1,
+        "auc": 0.586200555737169,
+        "auc_minus_full": -0.006226503759398483,
+        "iterations": 12
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "fold": 2,
+        "auc": 0.6111532236586016,
+        "auc_minus_full": -0.020021101800823615,
+        "iterations": 22
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "fold": 3,
+        "auc": 0.5841255044969371,
+        "auc_minus_full": -0.022156890864764134,
+        "iterations": 14
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "fold": 4,
+        "auc": 0.6018201394585726,
+        "auc_minus_full": -0.003281378178835226,
+        "iterations": 12
+      },
+      {
+        "variant": "type_and_ownership",
+        "features": [
+          "Hospital Type",
+          "ownership_group"
+        ],
+        "fold": 5,
+        "auc": 0.5827368744872847,
+        "auc_minus_full": -0.0008972518457751599,
+        "iterations": 14
+      }
+    ],
+    "coefficients": [
+      {
+        "feature": "Hospital Type",
+        "category": "Acute Care - Veterans Administration",
+        "coefficient": 1.0948918733185453,
+        "rated_n": 112,
+        "high_n": 87,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "Hospital Type",
+        "category": "Acute Care Hospitals",
+        "coefficient": -0.5088114415966691,
+        "rated_n": 2654,
+        "high_n": 1067,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "Hospital Type",
+        "category": "Critical Access Hospitals",
+        "coefficient": -0.4617823499409123,
+        "rated_n": 400,
+        "high_n": 174,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "ownership_group",
+        "category": "Federal",
+        "coefficient": 0.13180371117602846,
+        "rated_n": 124,
+        "high_n": 91,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "ownership_group",
+        "category": "For-profit",
+        "coefficient": -0.3798203324636803,
+        "rated_n": 516,
+        "high_n": 146,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "ownership_group",
+        "category": "Government",
+        "coefficient": -0.2887182372583947,
+        "rated_n": 444,
+        "high_n": 139,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "ownership_group",
+        "category": "Non-profit",
+        "coefficient": 0.32658729275560805,
+        "rated_n": 2079,
+        "high_n": 950,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "ownership_group",
+        "category": "Tribal",
+        "coefficient": 0.33444564757126166,
+        "rated_n": 3,
+        "high_n": 2,
+        "sparse_n_lt_30": true
+      },
+      {
+        "feature": "Emergency Services",
+        "category": "No",
+        "coefficient": 0.27986628030141636,
+        "rated_n": 149,
+        "high_n": 78,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "Emergency Services",
+        "category": "Yes",
+        "coefficient": -0.1555681985204056,
+        "rated_n": 3017,
+        "high_n": 1250,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "region",
+        "category": "Midwest",
+        "coefficient": 0.445806668664115,
+        "rated_n": 851,
+        "high_n": 407,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "region",
+        "category": "Northeast",
+        "coefficient": 0.10113730232678618,
+        "rated_n": 477,
+        "high_n": 197,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "region",
+        "category": "South",
+        "coefficient": 0.1436649885397019,
+        "rated_n": 1185,
+        "high_n": 442,
+        "sparse_n_lt_30": false
+      },
+      {
+        "feature": "region",
+        "category": "Territories",
+        "coefficient": -0.9063030909492589,
+        "rated_n": 10,
+        "high_n": 1,
+        "sparse_n_lt_30": true
+      },
+      {
+        "feature": "region",
+        "category": "West",
+        "coefficient": 0.339992213199023,
+        "rated_n": 643,
+        "high_n": 281,
+        "sparse_n_lt_30": false
+      }
+    ],
+    "coefficient_intercept": 0.19700282765109464,
+    "coefficient_fit_iterations": 15,
+    "note": "Exploratory diagnostics, not feature selection or causal contributions. Full one-hot coding has no omitted reference category; L2 and correlated inputs affect coefficient allocation. Full-data coefficients are descriptive, not held-out validation."
+  },
+  "warnings": [
+    "Cross-sectional classification among rated hospitals, not future prediction or causal inference.",
+    "Rating-derived fields share information with the outcome; comparison performance does not validate the structural model.",
+    "Class weighting is used; output scores are not established as calibrated probabilities.",
+    "Hospital type and ownership overlap, particularly for VA; coefficients are not unique causal contributions.",
+    "Rating availability differs by hospital characteristics; rated-only results may be affected by selection.",
+    "Random hospital folds do not separate health systems, geography, or time; generalization to those settings is untested.",
+    "Fold SD is descriptive variability, not a confidence interval. No hyperparameter tuning or threshold selection was performed."
+  ],
+  "generated_at_utc": "2026-12-13T05:20:32.625426+00:00",
+  "detail_files": {
+    "oof": "threshold4_oof.csv",
+    "roc": "threshold4_roc.csv"
+  }
+}

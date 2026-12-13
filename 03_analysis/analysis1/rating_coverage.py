@@ -10,7 +10,7 @@ import pandas as pd
 from scipy.stats import chi2, chi2_contingency
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "data/processed/hospitals_clean.parquet"
 OUTPUT = ROOT / "results/analysis_1"
 GROUP_COLUMNS = {

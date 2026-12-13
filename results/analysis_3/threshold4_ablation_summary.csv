@@ -1,0 +1,10 @@
+variant,features,mean_fold_auc,sd_fold_auc,mean_auc_minus_full
+only: Hospital Type,['Hospital Type'],0.5331298152448322,0.009822529881351324,-0.0705940696128001
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",0.6049247838055741,0.02040361440342278,0.0012008989479418198
+only: ownership_group,['ownership_group'],0.5917282231409597,0.010492645945039694,-0.011995661716672545
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",0.5777022499782314,0.027171647078017818,-0.026021634879401033
+only: Emergency Services,['Emergency Services'],0.5100510411162347,0.012944506957313804,-0.09367284374139771
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",0.599445347998455,0.01806252418451527,-0.004278536859177362
+only: region,['region'],0.549819040864775,0.02497971074995594,-0.05390484399285735
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",0.5987395946128047,0.019744434626331422,-0.004984290244827605
+type_and_ownership,"['Hospital Type', 'ownership_group']",0.593207259567713,0.01262379167121367,-0.010516625289919323

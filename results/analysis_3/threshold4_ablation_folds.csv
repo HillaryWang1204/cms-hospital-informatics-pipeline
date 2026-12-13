@@ -1,0 +1,46 @@
+variant,features,fold,auc,auc_minus_full,iterations
+only: Hospital Type,['Hospital Type'],1,0.5384572164105917,-0.053969843085975744,7
+only: Hospital Type,['Hospital Type'],2,0.5328665669623651,-0.09830775849706008,7
+only: Hospital Type,['Hospital Type'],3,0.5186023642211797,-0.08768003114052159,7
+only: Hospital Type,['Hospital Type'],4,0.544990771123872,-0.06011074651353587,7
+only: Hospital Type,['Hospital Type'],5,0.5307321575061527,-0.05290196882690723,7
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",1,0.5916200147106897,-0.0008070447858777863,17
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",2,0.630462395771445,-0.0007119296879801729,28
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",3,0.6191381041158756,0.0128557087541743,17
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",4,0.6036248974569319,-0.001476620180475896,17
+without: Hospital Type,"['ownership_group', 'Emergency Services', 'region']",5,0.5797785069729285,-0.003855619360131346,17
+only: ownership_group,['ownership_group'],1,0.5845609267734554,-0.007866132723112096,15
+only: ownership_group,['ownership_group'],2,0.6049763373010182,-0.026197988158407015,16
+only: ownership_group,['ownership_group'],3,0.597964598143861,-0.008317797217840206,7
+only: ownership_group,['ownership_group'],4,0.5925963904840033,-0.012505127153404572,7
+only: ownership_group,['ownership_group'],5,0.578542863002461,-0.005091263330598839,14
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",1,0.5618410836874796,-0.03058597580908784,17
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",2,0.6036856446292843,-0.027488680830140888,18
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",3,0.5838181967179529,-0.02246419864374838,18
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",4,0.6000563986874486,-0.005045118949959182,17
+without: ownership_group,"['Hospital Type', 'Emergency Services', 'region']",5,0.539109926168991,-0.04452420016406888,18
+only: Emergency Services,['Emergency Services'],1,0.4972621771820856,-0.09516488231448189,4
+only: Emergency Services,['Emergency Services'],2,0.5314888037532524,-0.09968552170617284,3
+only: Emergency Services,['Emergency Services'],3,0.5040001229231116,-0.10228227243858967,4
+only: Emergency Services,['Emergency Services'],4,0.5068652584085316,-0.09823625922887624,3
+only: Emergency Services,['Emergency Services'],5,0.510638843314192,-0.07299528301886793,3
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",1,0.5971058761033018,0.004678816606734304,14
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",2,0.6204185531949765,-0.010755772264448682,23
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",3,0.6071633443281228,0.0008809489664215464,16
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",4,0.6013176784249386,-0.0037838392124692755,15
+without: Emergency Services,"['Hospital Type', 'ownership_group', 'region']",5,0.5712212879409352,-0.012412838392124703,15
+only: region,['region'],1,0.5289616704805491,-0.06346538901601839,10
+only: region,['region'],2,0.5707166417405912,-0.06045768371883398,10
+only: region,['region'],3,0.5623988445227509,-0.04388355083895035,10
+only: region,['region'],4,0.5698369565217392,-0.03526456111566867,9
+only: region,['region'],5,0.5171810910582445,-0.06645303527481539,9
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",1,0.5800046992481203,-0.012422360248447228,12
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",2,0.6301397226035115,-0.0010346028559137244,13
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",3,0.5868400565446313,-0.019442338817069915,15
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",4,0.6047015996718623,-0.0003999179655455043,15
+without: region,"['Hospital Type', 'ownership_group', 'Emergency Services']",5,0.5920118949958982,0.008377768662838347,14
+type_and_ownership,"['Hospital Type', 'ownership_group']",1,0.586200555737169,-0.006226503759398483,12
+type_and_ownership,"['Hospital Type', 'ownership_group']",2,0.6111532236586016,-0.020021101800823615,22
+type_and_ownership,"['Hospital Type', 'ownership_group']",3,0.5841255044969371,-0.022156890864764134,14
+type_and_ownership,"['Hospital Type', 'ownership_group']",4,0.6018201394585726,-0.003281378178835226,12
+type_and_ownership,"['Hospital Type', 'ownership_group']",5,0.5827368744872847,-0.0008972518457751599,14
