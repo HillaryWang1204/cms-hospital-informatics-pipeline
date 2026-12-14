@@ -27,6 +27,7 @@ Final Project/
 │   └── analysis3/           # High-rating classification
 ├── 04_api/                  # FastAPI routes and local checks
 ├── 05_dashboard/            # Streamlit interface and local checks
+├── 06_documentation/        # Design document and dashboard screenshots
 ├── data/
 │   ├── raw/
 │   ├── processed/
@@ -62,7 +63,7 @@ The deployment environment must be verified separately.
 | 3. Run analyses | [Analyses](03_analysis/README.md) | Complete |
 | 4. Build the API | [API guide](04_api/README.md) | Local and online API checks passed |
 | 5. Build the dashboard | [Dashboard guide](05_dashboard/README.md) | Local and online pages/controls checked |
-| 6. Write the design document and prepare the defense | To be added | Planned |
+| 6. Document and defend the project | [Design document](06_documentation/DESIGN_DOCUMENT.md) | Document prepared; defense preparation pending |
 
 Follow the guides in order. If the raw snapshot is already present, skip download:
 the acquisition script deliberately refuses to overwrite it. Derived outputs can
@@ -99,5 +100,6 @@ See the [deployment guide](DEPLOYMENT.md) for settings and verification.
 
 ## Next step
 
-Capture screenshots and complete the design document and defense preparation. The findings describe
+Read the [design document](06_documentation/DESIGN_DOCUMENT.md) and prepare the
+15-minute defense. The findings describe
 associations within this snapshot, not causal effects or future performance.

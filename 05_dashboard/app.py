@@ -112,14 +112,19 @@ def coverage():
     columns[2].metric("Small-group exclusions", result["small_group_excluded_n"])
     excluded = {row["group"] for row in result["excluded_groups"]}
     bars = []
+    short_types = {
+        "Acute Care Hospitals": "Acute Care",
+        "Critical Access Hospitals": "CAH",
+        "Acute Care - Veterans Administration": "VA",
+    }
     for row in result["coverage"]:
-        label = row["group"] + (" (excluded)" if row["group"] in excluded else "")
+        label = short_types.get(row["group"], row["group"]) + (" (excluded)" if row["group"] in excluded else "")
         for status, count in [("Rated", row["rated_n"]), ("Not rated", row["unrated_n"])]:
-            bars.append({"group": label, "status": status, "count": count, "group_n": row["total_n"]})
+            bars.append({"group": row["group"], "display_group": label, "status": status, "count": count, "group_n": row["total_n"]})
     if bars:
         chart = alt.Chart(pd.DataFrame(bars)).mark_bar().encode(
             x=alt.X("count:Q", stack="normalize", title="Share of hospitals", axis=alt.Axis(format="%")),
-            y=alt.Y("group:N", title=None),
+            y=alt.Y("display_group:N", title=None, axis=alt.Axis(labelLimit=240)),
             color=alt.Color("status:N", scale=alt.Scale(domain=["Rated", "Not rated"], range=["#0072B2", "#E69F00"]), title="Rating availability"),
             tooltip=["group:N", "status:N", "count:Q", "group_n:Q"],
         )
@@ -173,7 +178,13 @@ def distribution():
     st.subheader("Pairwise comparisons")
     st.write(result["pairwise_status"])
     if result["pairwise"]:
-        table(result["pairwise"])
+        st.dataframe(
+            pd.DataFrame(result["pairwise"]), width="stretch", hide_index=True,
+            column_config={
+                "raw_p_value": st.column_config.NumberColumn("Raw p", format="%.2e"),
+                "holm_p_value": st.column_config.NumberColumn("Holm p", format="%.2e"),
+            },
+        )
     st.caption("Holm adjusts all pairs within this sample. Probability is P(A>B) + half the tie probability; above 0.5 favors A. Nonsignificance does not establish equality.")
     st.caption("Rated hospitals are a selected subset. Federal is heavily composed of VA hospitals; neither ownership nor its coefficients establish causation.")
     warnings(result)
@@ -198,7 +209,7 @@ def classification():
     scores["display_model"] = scores["model"].map(MODEL_LABELS)
     chart = alt.Chart(scores).mark_bar(color="#0072B2").encode(
         x=alt.X("mean_fold_auc:Q", title="Mean five-fold AUC", scale=alt.Scale(domain=[0, 1])),
-        y=alt.Y("display_model:N", title=None),
+        y=alt.Y("display_model:N", title=None, sort=list(MODEL_LABELS.values()), axis=alt.Axis(labelLimit=240)),
         tooltip=["display_model:N", alt.Tooltip("mean_fold_auc:Q", format=".3f"), alt.Tooltip("sd_fold_auc:Q", format=".3f")],
     )
     st.altair_chart(chart)

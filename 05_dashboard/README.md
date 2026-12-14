@@ -51,7 +51,10 @@ precomputed combinations; diagnostics are available for all-rated threshold 4.
 
 Coverage and star charts use 100% stacked bars to compare groups of different
 sizes. Hover labels and tables preserve counts and percentages. Small groups
-remain visible with an excluded label instead of silently disappearing.
+remain visible with an excluded label instead of silently disappearing. Coverage
+charts use short hospital-type labels with full names in tooltips. Pairwise
+p-values use scientific notation, and model bars follow baseline → structural
+→ rating-derived comparison order.
 Star distributions retain more information than a mean or median alone.
 The one-star segment uses a darker starting shade and thin borders separate
 segments. Tables provide exact values without relying on color alone.
