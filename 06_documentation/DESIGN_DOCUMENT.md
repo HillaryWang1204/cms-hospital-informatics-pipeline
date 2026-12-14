@@ -449,10 +449,9 @@ limited discrimination claim. None establishes performance on future hospitals.
 
 ## 13. Dashboard screenshots
 
-Screenshots captured on December 14, 2026 show the current dashboard code
-rendered locally against the deployed API. They include the display refinements
-in this document; these UI refinements are not yet deployed. The images document
-the displayed selections rather than every possible state.
+Screenshots captured from the deployed dashboard on December 14, 2026 show the
+interface and its API connection. They document the displayed parameter selections
+rather than every possible state.
 
 ![Overview and cleaning page](screenshots/01_overview.png)
 
