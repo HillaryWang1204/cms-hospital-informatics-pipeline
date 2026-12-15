@@ -97,9 +97,3 @@ The full online API check passed. The dashboard service health check passed, and
 manually checked online.
 Both services use Render; free services may take time to wake after inactivity.
 See the [deployment guide](DEPLOYMENT.md) for settings and verification.
-
-## Next step
-
-Read the [design document](06_documentation/DESIGN_DOCUMENT.md) and prepare the
-15-minute defense. The findings describe
-associations within this snapshot, not causal effects or future performance.

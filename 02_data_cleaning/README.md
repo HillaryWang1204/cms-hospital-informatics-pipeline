@@ -60,7 +60,7 @@ From the project root, with `.venv` activated:
 python 02_data_cleaning/clean.py
 ```
 
-Input: `data/raw/hospital_general_information.csv`.
+Input: `data/raw/Hospital_General_Information_2.csv`.
 
 | Output | Purpose |
 | --- | --- |

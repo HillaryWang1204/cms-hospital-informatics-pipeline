@@ -67,16 +67,21 @@ Future data updates require a new reviewed snapshot and regenerated results.
 
 ## 3. Acquisition and storage
 
-The original file was downloaded manually from CMS after a programmatic request
-returned HTTP 403. The acquisition script then checked and saved that file.
-Its current automatic route uses the same
-[official static CSV](https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv).
+The study file was downloaded from the
+[CMS dataset page](https://data.cms.gov/provider-data/dataset/xubh-q36u) using
+**Download full dataset**, after an initial local programmatic request returned
+HTTP 403. The acquisition script imported that browser-downloaded CSV.
+Automatic acquisition is optional: `--download` checks the release in CMS metadata
+and reads its listed CSV URL. A metadata-listed URL can fail or change and is
+not a guarantee of direct access. Manual import does not claim that the browser
+used that particular resource URL.
 Both paths check required columns, row field counts, and the expected SHA256:
 
 ```text
 ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559
 ```
 
+The original filename is preserved at `data/raw/Hospital_General_Information_2.csv`.
 The script refuses to overwrite an existing snapshot. `snapshot.json` records
 the source, release, dimensions, hash, and import information. The manual browser
 download time is unknown; the file import time is recorded separately. A hash
@@ -392,7 +397,7 @@ to wake it. Settings are in the [deployment guide](../DEPLOYMENT.md).
 | Issue | Change and lesson |
 | --- | --- |
 | Initial local download returned HTTP 403 | Import the official browser-downloaded CSV. Later requests can return 200; this was not a claim of permanent blocking. |
-| Datastore export had different CSV quoting and a different hash | Use the static official file for byte-identical reproduction; matching records do not imply matching bytes. |
+| Datastore export had different CSV quoting and a different hash | Keep the verified browser-downloaded snapshot and check its hash; matching records do not imply matching bytes. |
 | Numeric-only ID validation rejected federal IDs ending in F | Review the rule and retain legitimate hospitals instead of deleting them. |
 | Extreme chi-square p-values returned zero | Keep the software value with a note; report p<0.001 rather than exact zero. |
 | Initial interpretation overstated a Simpson reversal and CAH footnote 19 | Check strata and codes: the reversal is not shared by both strata, and CAH missing ratings mainly carry code 16. These were interpretation corrections, not changes to the records. |

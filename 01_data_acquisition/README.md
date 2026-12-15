@@ -20,9 +20,10 @@ file is kept unchanged for the rest of the project.
 
 Sources: [dataset page](https://data.cms.gov/provider-data/dataset/xubh-q36u),
 [metadata API](https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u),
-and [fixed CSV](https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv).
+and the **Download full dataset** button on the dataset page.
 Dates and the file URL were checked against CMS metadata on December 11, 2026.
-The script uses the fixed URL because the latest CMS release may change.
+The file hash fixes the study snapshot. A metadata-listed file URL is not a
+guaranteed permanent or directly accessible download link.
 
 Expected SHA256:
 
@@ -35,24 +36,32 @@ the same records but have a different hash because of formatting.
 
 ## Run
 
-From the project root, after the environment setup:
-
-```bash
-python 01_data_acquisition/download.py
-```
-
-If CMS returns HTTP 403, download the fixed CSV in a browser and import it:
+The study file was downloaded from the [CMS dataset page](https://data.cms.gov/provider-data/dataset/xubh-q36u)
+using **Download full dataset**. From the project root, import that downloaded CSV:
 
 ```bash
 python 01_data_acquisition/download.py --file "/path/to/Hospital_General_Information_2.csv"
 ```
+
+Optional automatic download:
+
+```bash
+python 01_data_acquisition/download.py --download
+```
+
+This option checks the metadata release, then reads its CSV download URL rather
+than hard-coding a resource path. CMS can still reject direct access or change the
+release. If it fails, use the website button. The SHA256 must match the study file;
+an export with different quoting can fail that byte check even if its records match.
+The repository already includes the verified original snapshot, so no new download
+is needed to reproduce later steps. Do not substitute a newer release silently.
 
 The script checks the hash, required columns, and field count in each row before
 saving. If a snapshot already exists, skip this step and proceed to cleaning.
 
 ## Outputs
 
-- `data/raw/hospital_general_information.csv`: unchanged source file.
+- `data/raw/Hospital_General_Information_2.csv`: unchanged source file.
 - `data/metadata/snapshot.json`: source, dates, hash, dimensions, and column names.
 
 Existing files are not overwritten. Manual imports record the filename and import

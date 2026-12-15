@@ -6,7 +6,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data/raw/hospital_general_information.csv"
+RAW = ROOT / "data/raw/Hospital_General_Information_2.csv"
 OUT = ROOT / "data/processed/hospitals_clean.parquet"
 LOG = ROOT / "data/metadata/cleaning_log.csv"
 MISSING_REPORT = ROOT / "data/metadata/missingness.csv"
